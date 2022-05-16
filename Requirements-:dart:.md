@@ -1,0 +1,17 @@
+# Requirements list :dart:
+After choosing a specific feature/job story to workout out the next step of the process is to create a requirements list. This list contains a clear set of requirements which a required to realise the feature. To be able to develop in a efficient and proper way the requirements should be categorized and prioritized using the MoSCoW method which stands for:
+
+* **M**ust have: Requirements labelled as Must have are critical to the product and need to be finalised. The product will not function without these specifics.
+* **S**hould have: Requirements labelled as Should have are important but not necessary for delivery product.
+* **C**ould have: Requirements labelled as Could have are desirable but not necessary.
+* **W**ould have (this time): Requirements labelled as Would have, will most likely not be delivered or rescheduled in a later timeframe.
+
+
+| **#** | **Requirement** | **Priority** |
+| ------------- | ------------- | ------------- |
+| 1  | Users must be able to match other users | Must have  |
+| 2  | Users must be able to unmatch other users | Must have  |
+| 3  | Users should be able to see a matched results overview  | Should have  |
+| 4  | Users should be able to view a specific match  | Should have  |
+| 5  | Users should be able to block other users  | Should have  |
+| 6  | Content Cell  | Content Cell  |
