@@ -14,4 +14,3 @@ After choosing a specific feature/job story to workout out the next step of the 
 | 3  | Users should be able to see a matched results overview  | Should have  |
 | 4  | Users should be able to view a specific match  | Should have  |
 | 5  | Users should be able to block other users  | Should have  |
-| 6  | Content Cell  | Content Cell  |
