@@ -1,6 +1,6 @@
 # Project Tech
 ## Concept
-* [:memo: Concepting & General thoughts](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Concept)
+* [:pencil2: Concepting & General thoughts](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Concept)
 * [:page_facing_up: Job stories](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Job-Stories)
 * [:dart: Requirements list](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Requirements)
 * [:scroll: UI sketches](https://github.com/Michelwas97/Block-Tech-Michel/wiki/UI-sketches)
