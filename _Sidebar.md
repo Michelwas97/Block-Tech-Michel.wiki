@@ -6,3 +6,4 @@
 * [:scroll: UI sketches](https://github.com/Michelwas97/Block-Tech-Michel/wiki/UI-sketches)
 * [:vibration_mode: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Benchmarkcreations)
 ## Configuration
+* [Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
