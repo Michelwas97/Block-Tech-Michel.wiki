@@ -9,8 +9,10 @@ After choosing a specific feature/job story to workout out the next step of the 
 
 | **#** | **Requirement** | **Priority** |
 | ------------- | ------------- | ------------- |
-| 1  | Users must be able to match other users | Must have  |
-| 2  | Users must be able to unmatch other users | Must have  |
-| 3  | Users should be able to see a matched results overview  | Should have  |
-| 4  | Users should be able to view a specific match  | Should have  |
-| 5  | Users should be able to block other users  | Should have  |
+| 1  | Users must be able to go swipe/go through a set amount of users | Must have  |
+| 2  | Users must be able to like other users | Must have  |
+| 3  | Users must be able to unlike other users | Must have  |
+| 4  | Users must be able to connect with other users | Must have  |
+| 5  | Users should be able to see a matched results overview  | Should have  |
+| 6  | Users should be able to view a specific match  | Should have  |
+| 7  | Users should be able to block other users  | Should have  |
