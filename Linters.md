@@ -4,7 +4,7 @@ Linters are automated tools that help you debug your code and prevent issues. Th
 
 Using a linter will improve your code quality and makes sure your  code is readable and easy to maintain. So, for my project I looked at the followingJavascript linters and wrote down their pros and cons:
 
-ES lint
+## ES lint
 
 Pros | Cons
 -- | --
