@@ -1,4 +1,4 @@
-# Concepting
+# Concepting :pencil2:
 
 After the kick-off presentation of Ivo Nijhuis we immediatly started thinking out our assignment which we will be making during this course. The assignment would be creating a matching application. This application will eventually be built as a team, but for the first 4 weeks the whole class has gotten a individual assignment. This assignment has to be a part of the complete matching application. I chose to make a matching system for a studymate matcher finder.
 
