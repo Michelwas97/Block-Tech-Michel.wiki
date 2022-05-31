@@ -6,5 +6,5 @@
 * [:scroll: UI sketches](https://github.com/Michelwas97/Block-Tech-Michel/wiki/UI-sketches)
 * [:vibration_mode: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Benchmarkcreations)
 ## Configuration
-* [:computer: Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
+* [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
 * [:bookmark_tabs: Text-editor](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Text-editor)
