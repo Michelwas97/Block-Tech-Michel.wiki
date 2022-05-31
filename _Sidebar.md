@@ -7,4 +7,4 @@
 * [:vibration_mode: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Benchmarkcreations)
 ## Configuration
 * [:computer: Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
-* [:vibration_mode: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Benchmarkcreations)
+* [:bookmark_tabs: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Text-editor)
