@@ -1,4 +1,4 @@
-# Git strategy
+# Git strategy chart_with_upwards_trend
 On this page you can find what standards I use for git
 ## Git commit :speech_balloon:
 When commiting changes I always use 4 different types of keywords before the actual message.
