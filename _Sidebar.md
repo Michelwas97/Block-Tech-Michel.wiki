@@ -12,3 +12,5 @@
 * [:wrench: Linters & Formatters](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Linters)
 * [:cloud: Deployment](https://github.com/Michelwas97/Block-Tech-Michel/wiki/deployment)
 ## Server side
+* [:classical_building: Templating](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Templating)
+
