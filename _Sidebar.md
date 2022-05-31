@@ -14,4 +14,6 @@
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Database)
+## Meta
+* [:receipt: Resources](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Resources)
 
