@@ -15,6 +15,7 @@ There is one cluster with one collection which holds all information needed to l
   "profilepic": "string",
   "firstname": "string",
   "lastname": "string",
+  "email": "string",
   "education": "string",
   "liked": boolean
 }
