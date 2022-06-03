@@ -8,5 +8,6 @@
 * [async function - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 * [dotenv-nodejs](https://www.npmjs.com/package/dotenv)
 * [Insert and View Data in Your Cluster](https://www.mongodb.com/docs/manual/tutorial/insert-documents/)
+* [Drag and Drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API/File_drag_and_drop)
 
 More TBA
