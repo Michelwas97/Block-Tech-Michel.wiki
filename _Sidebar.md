@@ -9,7 +9,7 @@
 * [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
 * [:bookmark_tabs: Text-editor](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Text-editor)
 * [:computer: Command line](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Command-line)
-* [:wrench: Linters & Formatters](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Linters)
+* [:wrench: Linters & Formatters](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Linters-&-Formatters)
 * [:cloud: Deployment](https://github.com/Michelwas97/Block-Tech-Michel/wiki/deployment)
 ## Server side
 * [:classical_building: Templating](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Templating)
