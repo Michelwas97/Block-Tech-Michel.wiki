@@ -22,4 +22,4 @@ Web application
 3. Specifying fallback fonts for when the user for some reason isn't able to view the main font used.
 
 ## My choice
-As for the assignment I have chosen to make a scroll to top button, the scrolling to top as basis will be done through CSS. I will enhance the scrolling by adding JS that will show the button only when the user has scrolled down a bit. So when JS is disabled the user can still use the button but the button will always be visible to the user.
+As for the assignment I have chosen to progressively enhance my chosen drag and drop API, the reason for this is because it is necessary for my backend system aswell. The backend requires the user to upload an image, if javascript is disabled or not working properly then the user can still use the default upload file button and still make the post request.
