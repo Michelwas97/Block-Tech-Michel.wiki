@@ -1,4 +1,4 @@
-# API
+# API :globe_with_meridians:
 API's stands for "Application Programming Interface".
 
 An API is mediator which allows communication between two different applications. So through the usage of an API a developer is able to send a request to a different application who in turn responses with whatever the developer asked for. API's allow developers to work smarter and more effecient as there are many API who help create more advanced functionality. These API are especially useful due to their reusability.
