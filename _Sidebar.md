@@ -15,7 +15,7 @@
 * [:classical_building: Templating](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Templating)
 * [:floppy_disk: Database](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Database)
 ## Client side
+* [:globe_with_meridians: Api's](https://github.com/Michelwas97/Block-Tech-Michel/wiki/API)
 * [:bike: Progressive enhancement](https://github.com/Michelwas97/Block-Tech-Michel/wiki/progressive-enhancement)
-* [Api's](https://github.com/Michelwas97/Block-Tech-Michel/wiki/API)
 ## Meta
 * [:receipt: Resources](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Resources)
