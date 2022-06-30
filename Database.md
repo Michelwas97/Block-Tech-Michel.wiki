@@ -15,7 +15,6 @@ There is one cluster with one collection which holds all information needed to l
   "profilepic": "string",
   "firstname": "string",
   "lastname": "string",
-  "email": "string",
   "education": "string",
   "liked": boolean
 }
@@ -25,10 +24,7 @@ There is one cluster with one collection which holds all information needed to l
 To add a student a "admin" goes to the admin page and then fills in the form located on that page. Upon submission a POST request will be sent towards the database which then creates a new student with the data that the "admin" submitted.
 
 ### View liked students
-TBA
-
-### View all students to like
-TBA
+To view a student a user goes to the liked page and then gets to see all the liked students
 
 ### Delete liked students
-TBA
+"Admin" can see the DELETE button on each student on the overview page.
