@@ -8,4 +8,4 @@ My first API I am going to use is [Drag and Drop](https://developer.mozilla.org/
 
 Then I thought it was an cool idea to also make some kind of previewer of the images that are getting uploaded for a better user experience. For that I have made use of the [FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader?retiredLocale=nl) web API this API can read the contents of files, which I then can apply as a background image to a created element. 
 
-As for the public API I decided to persuade fellow students to watch anime so I decided to use [Anime-chan](https://github.com/RocktimSaikia/anime-chan). This API prints out random anime quotes that will trigger the curious in the students that will make them search for the anime.
+As for the public API I decided to persuade fellow students to watch anime so I decided to use [Inspiration](https://api.goprogram.ai/inspiration/docs/). This API prints out random inspirational quotes that will motivate students to study even more. And I also chose this one because it fits within my case of getting a study buddy and getting motivation, this way the student gets it through two factors.
