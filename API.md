@@ -9,3 +9,5 @@ My first API I am going to use is [Drag and Drop](https://developer.mozilla.org/
 Then I thought it was an cool idea to also make some kind of previewer of the images that are getting uploaded for a better user experience. For that I have made use of the [FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader?retiredLocale=nl) web API this API can read the contents of files, which I then can apply as a background image to a created element. 
 
 As for the public API I decided that the admin using this and creating students could also use some inspiration so I chose [Inspiration](https://api.goprogram.ai/inspiration/docs/). This API prints out random inspirational quotes that will motivate the admin to work even better. That way not only the users are helped but also the person using the application.
+### Sources
+[Codepen drag and drop with previewer](https://codepen.io/dcode-software/pen/xxwpLQo)
