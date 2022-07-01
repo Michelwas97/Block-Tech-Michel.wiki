@@ -93,9 +93,9 @@ const example = () => {
 The data from the get response will implement the name of the user in the console log, this way strings dont have to be broken up anymore.
 However, here are a few other specific rulesets I keep in mind when I am coding:
 
-* Put comments on seperate lines before the code they are referring to
+* Put comments on seperate lines before the code they are referring to, they are also english
 * No spaces after opening brackets — (element) and not ( element )
 * End all statements with a semicolon — ;
 * When declaring variables, use const and let
 * When declaring variables, use clear variable and easy to understand names
-* Coding will be done in english like backend structure is english but takes dutch names for example
+* Coding will be done in english like backend structure is english but takes dutch names
