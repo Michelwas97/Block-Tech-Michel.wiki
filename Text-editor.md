@@ -3,7 +3,7 @@
 The text editor that I use myself is Visual Studio Code, This is due to the fact it has really nice customization extension which help me format my document and even create snippets for me to code faster and more effecient.
 
 These are the extensions I use:
-* Beatify
+* Prettier
 * EJS language support
 * Github
 * Github Pull Requests and Issues
